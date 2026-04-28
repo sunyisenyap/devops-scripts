@@ -1,0 +1,5 @@
+*.apk
+*.log
+*.tmp
+.env
+.DS_Store
